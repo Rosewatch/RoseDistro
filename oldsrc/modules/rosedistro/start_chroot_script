@@ -20,5 +20,15 @@ unpack /filesystem/boot /boot
 echo "This is an example module, install and set up what you need here!"
 echo "$ROSEDISTRO_VAR"
 
+SHUTDOWN_CONFIG="dtoverlay=gpio-shutdown,debounce=5000"
+
+# Enable uart on boot
+if [ ${BASE_ENABLE_UART} == "yes" ]
+then
+    if ! grep -q "^${SHUTDOWN_CONFIG}" /"${BASE_BOOT_MOUNT_PATH}"/config.txt ; then
+      echo "${SHUTDOWN_CONFIG}" >> /"${BASE_BOOT_MOUNT_PATH}"/config.txt
+    fi
+fi
+
 # Unpack root at the end, so files are modified before
 unpack /filesystem/root /

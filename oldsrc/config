@@ -1,0 +1,11 @@
+export DIST_NAME=RoseDistro
+export DIST_VERSION=0.1.0
+
+# rpi-imager json generator settings
+export RPI_IMAGER_NAME="${DIST_NAME}"
+export RPI_IMAGER_DESCRIPTION="The distro for a pip boy like project"
+export RPI_IMAGER_WEBSITE="https://github.com/Rosewatch"
+export RPI_IMAGER_ICON="https://raw.githubusercontent.com/Rosewatch/rosewatch.github.io/refs/heads/main/img/Rose.png"
+
+export MODULES="base(admin-toolkit,network,usbconsole,disable-services(auto-hotspot,raspicam,rosedistro))"
+export options loop max_loop=128

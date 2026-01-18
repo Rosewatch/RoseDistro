@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C /mnt/Vault/Prog/rosewatch/RoseDistro ls-files:*)",
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "Bash(chmod:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}

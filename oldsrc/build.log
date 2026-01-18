@@ -1,0 +1,822 @@
+++++ realpath -s /CustomPiOS/build
++++ dirname /CustomPiOS/build
+++ BUILD_SCRIPT_PATH=/CustomPiOS
+++ CONFIG_FILE=/distro/config
+++ '[' -f /distro/config ']'
+++ echo 'Found a dist config file, if BASE_BOARD is set there will source it before generating the extra board config'
+Found a dist config file, if BASE_BOARD is set there will source it before generating the extra board config
++++ bash -c 'source "/distro/config" >/dev/null 2>&1; echo $BASE_BOARD'
+++ BASE_BOARD_FROM_CONFIG=raspberrypiarmhf
+++ '[' -n raspberrypiarmhf ']'
+++ export BASE_BOARD=raspberrypiarmhf
+++ BASE_BOARD=raspberrypiarmhf
+++ echo 'BASE_BOARD set to raspberrypiarmhf from /distro/config before generating board config.'
+BASE_BOARD set to raspberrypiarmhf from /distro/config before generating board config.
++++ mktemp
+++ export EXTRA_BOARD_CONFIG=/tmp/tmp.1xFM21aPnf
+++ EXTRA_BOARD_CONFIG=/tmp/tmp.1xFM21aPnf
+++ /CustomPiOS/custompios_core/generate_board_config.py /tmp/tmp.1xFM21aPnf
+++ echo 'Temp source file: /tmp/tmp.1xFM21aPnf'
+Temp source file: /tmp/tmp.1xFM21aPnf
+++ source /CustomPiOS/common.sh
+++ install_cleanup_trap
+++ set -e
+++ trap cleanup SIGINT SIGTERM
+++++ realpath -s /CustomPiOS/build
++++ dirname /CustomPiOS/build
+++ CUSTOM_OS_PATH=/CustomPiOS
+++ source /CustomPiOS/config default /tmp/tmp.1xFM21aPnf default
++++++ realpath -s /CustomPiOS/config
+++++ dirname /CustomPiOS/config
++++ CONFIG_DIR=/CustomPiOS
++++ source /CustomPiOS/common.sh
++++ WORKSPACE_POSTFIX=
++++ export BUILD_VARIANT=
++++ BUILD_VARIANT=
++++ BUILD_VARIANT=default
++++ : default
++++ EXTRA_BAORD_CONFIG=/tmp/tmp.1xFM21aPnf
++++ export BUILD_FLAVOR=
++++ BUILD_FLAVOR=
++++ : default
++++ echo -e '--> Building VARIANT default, FLAVOR default'
+--> Building VARIANT default, FLAVOR default
++++ '[' -f /CustomPiOS/config.local ']'
++++ source /distro/config
+++++ export DIST_NAME=RoseDistro
+++++ DIST_NAME=RoseDistro
+++++ export DIST_VERSION=0.1.0
+++++ DIST_VERSION=0.1.0
+++++ export RPI_IMAGER_NAME=RoseDistro
+++++ RPI_IMAGER_NAME=RoseDistro
+++++ export 'RPI_IMAGER_DESCRIPTION=The distro for a pip boy like project'
+++++ RPI_IMAGER_DESCRIPTION='The distro for a pip boy like project'
+++++ export RPI_IMAGER_WEBSITE=https://github.com/Rosewatch
+++++ RPI_IMAGER_WEBSITE=https://github.com/Rosewatch
+++++ export RPI_IMAGER_ICON=https://raw.githubusercontent.com/Rosewatch/rosewatch.github.io/refs/heads/main/img/Rose.png
+++++ RPI_IMAGER_ICON=https://raw.githubusercontent.com/Rosewatch/rosewatch.github.io/refs/heads/main/img/Rose.png
+++++ export 'MODULES=base(admin-toolkit,network,usbconsole,disable-services(auto-hotspot,raspicam,rosedistro))'
+++++ MODULES='base(admin-toolkit,network,usbconsole,disable-services(auto-hotspot,raspicam,rosedistro))'
+++++ export options loop max_loop=128
+++++ max_loop=128
++++ '[' default '!=' default ']'
++++ echo Import the variant config if we have one
+Import the variant config if we have one
++++ '[' -n '' ']'
++++ '[' -n '' ']'
++++ '[' -f /distro/config.local ']'
++++ TMP='base,admin-toolkit,network,usbconsole,disable-services,auto-hotspot,raspicam,rosedistro))'
++++ TMP='base,admin-toolkit,network,usbconsole,disable-services,auto-hotspot,raspicam,rosedistro))'
++++ MODULES_LIST=base,admin-toolkit,network,usbconsole,disable-services,auto-hotspot,raspicam,rosedistro,,
++++ '[' -n /distro/workspace ']'
++++ '[' -n /distro/workspace/mount ']'
++++ '[' -f /tmp/tmp.1xFM21aPnf ']'
++++ source /tmp/tmp.1xFM21aPnf
+++++ export BASE_ARCH=armhf
+++++ BASE_ARCH=armhf
++++ export REMOTE_AND_META_CONFIG=/distro/workspace/remote_and_meta_config
++++ REMOTE_AND_META_CONFIG=/distro/workspace/remote_and_meta_config
++++ '[' -f /distro/workspace/remote_and_meta_config ']'
++++ source /distro/workspace/remote_and_meta_config
++++ load_module_config base,admin-toolkit,network,usbconsole,disable-services,auto-hotspot,raspicam,rosedistro,,
++++ MODULES_AFTER=base,admin-toolkit,network,usbconsole,disable-services,auto-hotspot,raspicam,rosedistro,,
+++++ echo base,admin-toolkit,network,usbconsole,disable-services,auto-hotspot,raspicam,rosedistro,,
+++++ tr , '\n'
++++ for module in $(echo "${MODULES_AFTER}" | tr "," "\n")
++++ '[' -d /distro/modules/base ']'
++++ '[' -d /CustomPiOS/modules/base ']'
++++ export MODULE_PATH=/CustomPiOS/modules/base
++++ MODULE_PATH=/CustomPiOS/modules/base
++++ echo 'loading base config at /CustomPiOS/modules/base/config'
+loading base config at /CustomPiOS/modules/base/config
++++ '[' -f /CustomPiOS/modules/base/config ']'
++++ source /CustomPiOS/modules/base/config
+++++ BASE_VERSION=2.0.0
+++++ '[' -n '' ']'
+++++ BASE_PRESCRIPT=
+++++ '[' -n '' ']'
+++++ BASE_POSTSCRIPT=
+++++ '[' -n raspberrypiarmhf ']'
+++++ '[' -n debian_bookworm ']'
+++++ echo 'GOT BASE BOARD raspberrypiarmhf'
+GOT BASE BOARD raspberrypiarmhf
+++++ '[' raspberrypiarmhf == raspberrypiarmhf ']'
+++++ '[' -n /distro/image ']'
+++++ '[' -n yes ']'
+++++ '[' -n raspbian ']'
+++++ '[' raspbian = ubuntu ']'
+++++ '[' raspbian == raspios64 ']'
+++++ '[' -n /distro/image/2025-12-04-raspios-trixie-armhf-lite.img.xz ']'
+++++ '[' -n pi ']'
+++++ '[' -n yes ']'
+++++ '[' -n raspberry ']'
+++++ '[' -n yes ']'
+++++ '[' -n default ']'
+++++ '[' -n default ']'
+++++ '[' -n /distro/workspace ']'
+++++ '[' -n /distro/workspace/mount ']'
+++++ '[' -n boot/firmware ']'
+++++ '[' -n 2 ']'
+++++ '[' -n 200 ']'
+++++ '[' -n 200 ']'
+++++ '[' -n /distro/workspace/aptcache ']'
+++++ '[' -n '' ']'
+++++ BASE_APT_PROXY=
+++++ '[' -n '' ']'
+++++ BASE_APT_MIRROR=
+++++ '[' -n '' ']'
+++++ BASE_PYPI_INDEX=
+++++ '[' -n rosedistro ']'
+++++ '[' -n '' ']'
+++++ BASE_USE_ALT_DNS=
+++++ '[' -n '' ']'
+++++ BASE_BUILD_REPO_MIRROR=
+++++ '[' -n yes ']'
+++++ '[' -n '' ']'
++++++ git -C /CustomPiOS rev-parse HEAD
+fatal: not a git repository (or any of the parent directories): .git
+++++ BASE_COMMIT=
+++++ true
+++++ '[' -n default ']'
+++++ '[' -n default ']'
+++++ '[' -n default ']'
+++++ '[' -n default ']'
+++++ '[' -n armhf ']'
+++++ '[' -n no ']'
+++++ '[' -n no ']'
+++++ : yes
++++ echo ================================================================
+================================================================
++++ echo 'Using the following config:'
+Using the following config:
++++ module_up=BASE
++++ module_up=BASE_
++++ IFS=
++++ read -r var
+++++ compgen -A variable BASE_
++++ export BASE_ADD_USER
++++ echo BASE_ADD_USER
+BASE_ADD_USER
++++ IFS=
++++ read -r var
++++ export BASE_APT_CACHE
++++ echo BASE_APT_CACHE
+BASE_APT_CACHE
++++ IFS=
++++ read -r var
++++ export BASE_APT_CLEAN
++++ echo BASE_APT_CLEAN
+BASE_APT_CLEAN
++++ IFS=
++++ read -r var
++++ export BASE_APT_MIRROR
++++ echo BASE_APT_MIRROR
+BASE_APT_MIRROR
++++ IFS=
++++ read -r var
++++ export BASE_APT_PROXY
++++ echo BASE_APT_PROXY
+BASE_APT_PROXY
++++ IFS=
++++ read -r var
++++ export BASE_ARCH
++++ echo BASE_ARCH
+BASE_ARCH
++++ IFS=
++++ read -r var
++++ export BASE_BOARD
++++ echo BASE_BOARD
+BASE_BOARD
++++ IFS=
++++ read -r var
++++ export BASE_BOARD_FROM_CONFIG
++++ echo BASE_BOARD_FROM_CONFIG
+BASE_BOARD_FROM_CONFIG
++++ IFS=
++++ read -r var
++++ export BASE_BOOT_MOUNT_PATH
++++ echo BASE_BOOT_MOUNT_PATH
+BASE_BOOT_MOUNT_PATH
++++ IFS=
++++ read -r var
++++ export BASE_BUILD_REPO_MIRROR
++++ echo BASE_BUILD_REPO_MIRROR
+BASE_BUILD_REPO_MIRROR
++++ IFS=
++++ read -r var
++++ export BASE_COMMIT
++++ echo BASE_COMMIT
+BASE_COMMIT
++++ IFS=
++++ read -r var
++++ export BASE_CONFIG_KEYBOARD
++++ echo BASE_CONFIG_KEYBOARD
+BASE_CONFIG_KEYBOARD
++++ IFS=
++++ read -r var
++++ export BASE_CONFIG_LOCALE
++++ echo BASE_CONFIG_LOCALE
+BASE_CONFIG_LOCALE
++++ IFS=
++++ read -r var
++++ export BASE_CONFIG_MEMSPLIT
++++ echo BASE_CONFIG_MEMSPLIT
+BASE_CONFIG_MEMSPLIT
++++ IFS=
++++ read -r var
++++ export BASE_CONFIG_TIMEZONE
++++ echo BASE_CONFIG_TIMEZONE
+BASE_CONFIG_TIMEZONE
++++ IFS=
++++ read -r var
++++ export BASE_DISTRO
++++ echo BASE_DISTRO
+BASE_DISTRO
++++ IFS=
++++ read -r var
++++ export BASE_ENABLE_UART
++++ echo BASE_ENABLE_UART
+BASE_ENABLE_UART
++++ IFS=
++++ read -r var
++++ export BASE_IGNORE_VARIANT_NAME
++++ echo BASE_IGNORE_VARIANT_NAME
+BASE_IGNORE_VARIANT_NAME
++++ IFS=
++++ read -r var
++++ export BASE_IMAGE_ENLARGEROOT
++++ echo BASE_IMAGE_ENLARGEROOT
+BASE_IMAGE_ENLARGEROOT
++++ IFS=
++++ read -r var
++++ export BASE_IMAGE_PATH
++++ echo BASE_IMAGE_PATH
+BASE_IMAGE_PATH
++++ IFS=
++++ read -r var
++++ export BASE_IMAGE_RASPBIAN
++++ echo BASE_IMAGE_RASPBIAN
+BASE_IMAGE_RASPBIAN
++++ IFS=
++++ read -r var
++++ export BASE_IMAGE_RESIZEROOT
++++ echo BASE_IMAGE_RESIZEROOT
+BASE_IMAGE_RESIZEROOT
++++ IFS=
++++ read -r var
++++ export BASE_MOUNT_PATH
++++ echo BASE_MOUNT_PATH
+BASE_MOUNT_PATH
++++ IFS=
++++ read -r var
++++ export BASE_OS
++++ echo BASE_OS
+BASE_OS
++++ IFS=
++++ read -r var
++++ export BASE_OVERRIDE_HOSTNAME
++++ echo BASE_OVERRIDE_HOSTNAME
+BASE_OVERRIDE_HOSTNAME
++++ IFS=
++++ read -r var
++++ export BASE_POSTSCRIPT
++++ echo BASE_POSTSCRIPT
+BASE_POSTSCRIPT
++++ IFS=
++++ read -r var
++++ export BASE_PRESCRIPT
++++ echo BASE_PRESCRIPT
+BASE_PRESCRIPT
++++ IFS=
++++ read -r var
++++ export BASE_PYPI_INDEX
++++ echo BASE_PYPI_INDEX
+BASE_PYPI_INDEX
++++ IFS=
++++ read -r var
++++ export BASE_RELEASE_COMPRESS
++++ echo BASE_RELEASE_COMPRESS
+BASE_RELEASE_COMPRESS
++++ IFS=
++++ read -r var
++++ export BASE_RELEASE_IMG_NAME
++++ echo BASE_RELEASE_IMG_NAME
+BASE_RELEASE_IMG_NAME
++++ IFS=
++++ read -r var
++++ export BASE_RELEASE_ZIP_NAME
++++ echo BASE_RELEASE_ZIP_NAME
+BASE_RELEASE_ZIP_NAME
++++ IFS=
++++ read -r var
++++ export BASE_ROOT_PARTITION
++++ echo BASE_ROOT_PARTITION
+BASE_ROOT_PARTITION
++++ IFS=
++++ read -r var
++++ export BASE_SSH_ENABLE
++++ echo BASE_SSH_ENABLE
+BASE_SSH_ENABLE
++++ IFS=
++++ read -r var
++++ export BASE_USER
++++ echo BASE_USER
+BASE_USER
++++ IFS=
++++ read -r var
++++ export BASE_USER_PASSWORD
++++ echo BASE_USER_PASSWORD
+BASE_USER_PASSWORD
++++ IFS=
++++ read -r var
++++ export BASE_USE_ALT_DNS
++++ echo BASE_USE_ALT_DNS
+BASE_USE_ALT_DNS
++++ IFS=
++++ read -r var
++++ export BASE_VERSION
++++ echo BASE_VERSION
+BASE_VERSION
++++ IFS=
++++ read -r var
++++ export BASE_WORKSPACE
++++ echo BASE_WORKSPACE
+BASE_WORKSPACE
++++ IFS=
++++ read -r var
++++ export BASE_ZIP_IMG
++++ echo BASE_ZIP_IMG
+BASE_ZIP_IMG
++++ IFS=
++++ read -r var
++++ echo ================================================================
+================================================================
++++ for module in $(echo "${MODULES_AFTER}" | tr "," "\n")
++++ '[' -d /distro/modules/admin-toolkit ']'
++++ '[' -d /CustomPiOS/modules/admin-toolkit ']'
++++ export MODULE_PATH=/CustomPiOS/modules/admin-toolkit
++++ MODULE_PATH=/CustomPiOS/modules/admin-toolkit
++++ echo 'loading admin-toolkit config at /CustomPiOS/modules/admin-toolkit/config'
+loading admin-toolkit config at /CustomPiOS/modules/admin-toolkit/config
++++ '[' -f /CustomPiOS/modules/admin-toolkit/config ']'
++++ source /CustomPiOS/modules/admin-toolkit/config
+++++ '[' -n default ']'
+++++ '[' -n default ']'
+++++ '[' -n default ']'
+++++ '[' -n no ']'
+++++ ADMIN_TOOLKIT_HOSTNAME_CHANGE_SCRIPT=no
+++++ '[' -n default ']'
+++++ '[' -n no ']'
+++++ '[' -n no ']'
+++++ '[' -n no ']'
+++++ '[' -n no ']'
+++++ '[' -n no ']'
+++++ '[' -n no ']'
+++++ '[' -n no ']'
+++++ '[' -n no ']'
+++++ '[' -n no ']'
+++++ '[' -n no ']'
+++++ '[' -n no ']'
+++++ '[' -n pi ']'
+++++ '[' -n no ']'
+++++ '[' -n no ']'
+++++ '[' -n pi ']'
+++++ '[' -n normal ']'
++++ echo ================================================================
+================================================================
++++ echo 'Using the following config:'
+Using the following config:
++++ module_up=ADMIN-TOOLKIT
++++ module_up=ADMIN_TOOLKIT_
+++++ compgen -A variable ADMIN_TOOLKIT_
++++ IFS=
++++ read -r var
++++ export ADMIN_TOOLKIT_CRON_JOB
++++ echo ADMIN_TOOLKIT_CRON_JOB
+ADMIN_TOOLKIT_CRON_JOB
++++ IFS=
++++ read -r var
++++ export ADMIN_TOOLKIT_CRON_USER
++++ echo ADMIN_TOOLKIT_CRON_USER
+ADMIN_TOOLKIT_CRON_USER
++++ IFS=
++++ read -r var
++++ export ADMIN_TOOLKIT_FULLNAME
++++ echo ADMIN_TOOLKIT_FULLNAME
+ADMIN_TOOLKIT_FULLNAME
++++ IFS=
++++ read -r var
++++ export ADMIN_TOOLKIT_HDMI_SCRIPTS
++++ echo ADMIN_TOOLKIT_HDMI_SCRIPTS
+ADMIN_TOOLKIT_HDMI_SCRIPTS
++++ IFS=
++++ read -r var
++++ export ADMIN_TOOLKIT_HOSTNAME_CHANGE_SCRIPT
++++ echo ADMIN_TOOLKIT_HOSTNAME_CHANGE_SCRIPT
+ADMIN_TOOLKIT_HOSTNAME_CHANGE_SCRIPT
++++ IFS=
++++ read -r var
++++ export ADMIN_TOOLKIT_INSTALL_LIST
++++ echo ADMIN_TOOLKIT_INSTALL_LIST
+ADMIN_TOOLKIT_INSTALL_LIST
++++ IFS=
++++ read -r var
++++ export ADMIN_TOOLKIT_NAME
++++ echo ADMIN_TOOLKIT_NAME
+ADMIN_TOOLKIT_NAME
++++ IFS=
++++ read -r var
++++ export ADMIN_TOOLKIT_PASSWORD
++++ echo ADMIN_TOOLKIT_PASSWORD
+ADMIN_TOOLKIT_PASSWORD
++++ IFS=
++++ read -r var
++++ export ADMIN_TOOLKIT_PI_NO_SUDO
++++ echo ADMIN_TOOLKIT_PI_NO_SUDO
+ADMIN_TOOLKIT_PI_NO_SUDO
++++ IFS=
++++ read -r var
++++ export ADMIN_TOOLKIT_REMOVE_NETWORK_MANAGER
++++ echo ADMIN_TOOLKIT_REMOVE_NETWORK_MANAGER
+ADMIN_TOOLKIT_REMOVE_NETWORK_MANAGER
++++ IFS=
++++ read -r var
++++ export ADMIN_TOOLKIT_SCREEN_ROTATION
++++ echo ADMIN_TOOLKIT_SCREEN_ROTATION
+ADMIN_TOOLKIT_SCREEN_ROTATION
++++ IFS=
++++ read -r var
++++ export ADMIN_TOOLKIT_SSH
++++ echo ADMIN_TOOLKIT_SSH
+ADMIN_TOOLKIT_SSH
++++ IFS=
++++ read -r var
++++ export ADMIN_TOOLKIT_SSH_ALLOW_ONLY_CREATED_USER
++++ echo ADMIN_TOOLKIT_SSH_ALLOW_ONLY_CREATED_USER
+ADMIN_TOOLKIT_SSH_ALLOW_ONLY_CREATED_USER
++++ IFS=
++++ read -r var
++++ export ADMIN_TOOLKIT_SSH_NO_PASS
++++ echo ADMIN_TOOLKIT_SSH_NO_PASS
+ADMIN_TOOLKIT_SSH_NO_PASS
++++ IFS=
++++ read -r var
++++ export ADMIN_TOOLKIT_SYSTEM_CRON
++++ echo ADMIN_TOOLKIT_SYSTEM_CRON
+ADMIN_TOOLKIT_SYSTEM_CRON
++++ IFS=
++++ read -r var
++++ export ADMIN_TOOLKIT_UFW_ENABLE_LOGGING
++++ echo ADMIN_TOOLKIT_UFW_ENABLE_LOGGING
+ADMIN_TOOLKIT_UFW_ENABLE_LOGGING
++++ IFS=
++++ read -r var
++++ export ADMIN_TOOLKIT_UFW_INSTALL
++++ echo ADMIN_TOOLKIT_UFW_INSTALL
+ADMIN_TOOLKIT_UFW_INSTALL
++++ IFS=
++++ read -r var
++++ export ADMIN_TOOLKIT_UFW_PORTS_TCP
++++ echo ADMIN_TOOLKIT_UFW_PORTS_TCP
+ADMIN_TOOLKIT_UFW_PORTS_TCP
++++ IFS=
++++ read -r var
++++ export ADMIN_TOOLKIT_UFW_PORTS_UDP
++++ echo ADMIN_TOOLKIT_UFW_PORTS_UDP
+ADMIN_TOOLKIT_UFW_PORTS_UDP
++++ IFS=
++++ read -r var
++++ export ADMIN_TOOLKIT_UPDATE_PACKAGES
++++ echo ADMIN_TOOLKIT_UPDATE_PACKAGES
+ADMIN_TOOLKIT_UPDATE_PACKAGES
++++ IFS=
++++ read -r var
++++ export ADMIN_TOOLKIT_USER_SCRIPTS
++++ echo ADMIN_TOOLKIT_USER_SCRIPTS
+ADMIN_TOOLKIT_USER_SCRIPTS
++++ IFS=
++++ read -r var
++++ export ADMIN_TOOLKIT_USER_SCRIPTS_NAME
++++ echo ADMIN_TOOLKIT_USER_SCRIPTS_NAME
+ADMIN_TOOLKIT_USER_SCRIPTS_NAME
++++ IFS=
++++ read -r var
++++ echo ================================================================
+================================================================
++++ for module in $(echo "${MODULES_AFTER}" | tr "," "\n")
++++ '[' -d /distro/modules/network ']'
++++ '[' -d /CustomPiOS/modules/network ']'
++++ export MODULE_PATH=/CustomPiOS/modules/network
++++ MODULE_PATH=/CustomPiOS/modules/network
++++ echo 'loading network config at /CustomPiOS/modules/network/config'
+loading network config at /CustomPiOS/modules/network/config
++++ '[' -f /CustomPiOS/modules/network/config ']'
++++ source /CustomPiOS/modules/network/config
+++++ '[' -n yes ']'
+++++ '[' -n udev ']'
+++++ '[' -n no ']'
+++++ '[' -n yes ']'
++++ echo ================================================================
+================================================================
++++ echo 'Using the following config:'
+Using the following config:
++++ module_up=NETWORK
++++ module_up=NETWORK_
++++ IFS=
++++ read -r var
+++++ compgen -A variable NETWORK_
++++ export NETWORK_DISABLE_PWRSAVE
++++ echo NETWORK_DISABLE_PWRSAVE
+NETWORK_DISABLE_PWRSAVE
++++ IFS=
++++ read -r var
++++ export NETWORK_NETWORK_MANAGER
++++ echo NETWORK_NETWORK_MANAGER
+NETWORK_NETWORK_MANAGER
++++ IFS=
++++ read -r var
++++ export NETWORK_PWRSAVE_TYPE
++++ echo NETWORK_PWRSAVE_TYPE
+NETWORK_PWRSAVE_TYPE
++++ IFS=
++++ read -r var
++++ export NETWORK_WPA_SUPPLICANT
++++ echo NETWORK_WPA_SUPPLICANT
+NETWORK_WPA_SUPPLICANT
++++ IFS=
++++ read -r var
++++ echo ================================================================
+================================================================
++++ for module in $(echo "${MODULES_AFTER}" | tr "," "\n")
++++ '[' -d /distro/modules/usbconsole ']'
++++ '[' -d /CustomPiOS/modules/usbconsole ']'
++++ export MODULE_PATH=/CustomPiOS/modules/usbconsole
++++ MODULE_PATH=/CustomPiOS/modules/usbconsole
++++ echo 'loading usbconsole config at /CustomPiOS/modules/usbconsole/config'
+loading usbconsole config at /CustomPiOS/modules/usbconsole/config
++++ '[' -f /CustomPiOS/modules/usbconsole/config ']'
++++ source /CustomPiOS/modules/usbconsole/config
++++ echo ================================================================
+================================================================
++++ echo 'Using the following config:'
+Using the following config:
++++ module_up=USBCONSOLE
++++ module_up=USBCONSOLE_
++++ IFS=
++++ read -r var
+++++ compgen -A variable USBCONSOLE_
++++ echo ================================================================
+================================================================
++++ for module in $(echo "${MODULES_AFTER}" | tr "," "\n")
++++ '[' -d /distro/modules/disable-services ']'
++++ '[' -d /CustomPiOS/modules/disable-services ']'
++++ export MODULE_PATH=/CustomPiOS/modules/disable-services
++++ MODULE_PATH=/CustomPiOS/modules/disable-services
++++ echo 'loading disable-services config at /CustomPiOS/modules/disable-services/config'
+loading disable-services config at /CustomPiOS/modules/disable-services/config
++++ '[' -f /CustomPiOS/modules/disable-services/config ']'
++++ echo 'WARNING: module disable-services has no config file'
+WARNING: module disable-services has no config file
++++ echo ================================================================
+================================================================
++++ echo 'Using the following config:'
+Using the following config:
++++ module_up=DISABLE-SERVICES
++++ module_up=DISABLE_SERVICES_
++++ IFS=
+++++ compgen -A variable DISABLE_SERVICES_
++++ read -r var
++++ echo ================================================================
+================================================================
++++ for module in $(echo "${MODULES_AFTER}" | tr "," "\n")
++++ '[' -d /distro/modules/auto-hotspot ']'
++++ '[' -d /CustomPiOS/modules/auto-hotspot ']'
++++ export MODULE_PATH=/CustomPiOS/modules/auto-hotspot
++++ MODULE_PATH=/CustomPiOS/modules/auto-hotspot
++++ echo 'loading auto-hotspot config at /CustomPiOS/modules/auto-hotspot/config'
+loading auto-hotspot config at /CustomPiOS/modules/auto-hotspot/config
++++ '[' -f /CustomPiOS/modules/auto-hotspot/config ']'
++++ source /CustomPiOS/modules/auto-hotspot/config
+++++ '[' -n rosedistro ']'
+++++ '[' -n raspberry ']'
+++++ '[' -n 6 ']'
++++ echo ================================================================
+================================================================
++++ echo 'Using the following config:'
+Using the following config:
++++ module_up=AUTO-HOTSPOT
++++ module_up=AUTO_HOTSPOT_
++++ IFS=
++++ read -r var
+++++ compgen -A variable AUTO_HOTSPOT_
++++ export AUTO_HOTSPOT_CHANNEL
++++ echo AUTO_HOTSPOT_CHANNEL
+AUTO_HOTSPOT_CHANNEL
++++ IFS=
++++ read -r var
++++ export AUTO_HOTSPOT_NAME
++++ echo AUTO_HOTSPOT_NAME
+AUTO_HOTSPOT_NAME
++++ IFS=
++++ read -r var
++++ export AUTO_HOTSPOT_PASSWORD
++++ echo AUTO_HOTSPOT_PASSWORD
+AUTO_HOTSPOT_PASSWORD
++++ IFS=
++++ read -r var
++++ echo ================================================================
+================================================================
++++ for module in $(echo "${MODULES_AFTER}" | tr "," "\n")
++++ '[' -d /distro/modules/raspicam ']'
++++ '[' -d /CustomPiOS/modules/raspicam ']'
++++ export MODULE_PATH=/CustomPiOS/modules/raspicam
++++ MODULE_PATH=/CustomPiOS/modules/raspicam
++++ echo 'loading raspicam config at /CustomPiOS/modules/raspicam/config'
+loading raspicam config at /CustomPiOS/modules/raspicam/config
++++ '[' -f /CustomPiOS/modules/raspicam/config ']'
++++ source /CustomPiOS/modules/raspicam/config
++++ echo ================================================================
+================================================================
++++ echo 'Using the following config:'
+Using the following config:
++++ module_up=RASPICAM
++++ module_up=RASPICAM_
++++ IFS=
++++ read -r var
+++++ compgen -A variable RASPICAM_
++++ echo ================================================================
+================================================================
++++ for module in $(echo "${MODULES_AFTER}" | tr "," "\n")
++++ '[' -d /distro/modules/rosedistro ']'
++++ export MODULE_PATH=/distro/modules/rosedistro
++++ MODULE_PATH=/distro/modules/rosedistro
++++ echo 'loading rosedistro config at /distro/modules/rosedistro/config'
+loading rosedistro config at /distro/modules/rosedistro/config
++++ '[' -f /distro/modules/rosedistro/config ']'
++++ source /distro/modules/rosedistro/config
+++++ ROSEDISTRO_VAR='This is a module variable'
++++ echo ================================================================
+================================================================
++++ echo 'Using the following config:'
+Using the following config:
++++ module_up=ROSEDISTRO
++++ module_up=ROSEDISTRO_
++++ IFS=
++++ read -r var
+++++ compgen -A variable ROSEDISTRO_
++++ export ROSEDISTRO_VAR
++++ echo ROSEDISTRO_VAR
+ROSEDISTRO_VAR
++++ IFS=
++++ read -r var
++++ echo ================================================================
+================================================================
+++ /CustomPiOS/config_sanity
+++ '[' '' == yes ']'
+++ source /CustomPiOS/custompios default
++++ set -e
++++ export LC_ALL=C
++++ LC_ALL=C
++++ source /CustomPiOS/common.sh
+++++ date
++++ echo_green -e '\nBUILD STARTED @ Sat Jan 17 12:39:24 UTC 2026!\n'
++++ echo -e -n '\e[92m'
+[92m+++ echo -e '\nBUILD' STARTED @ Sat Jan 17 12:39:24 UTC '2026!\n'
+
+BUILD STARTED @ Sat Jan 17 12:39:24 UTC 2026!
+
++++ echo -e -n '\e[0m'
+[0m+++ '[' -n 200 ']'
++++ which sfdisk
++++ mkdir -p /distro/workspace
++++ mkdir -p /distro/workspace/mount
++++ '[' -f /tmp/tmp.1xFM21aPnf ']'
++++ mv -v /tmp/tmp.1xFM21aPnf /distro/workspace/extra_board_config
+copied '/tmp/tmp.1xFM21aPnf' -> '/distro/workspace/extra_board_config'
+removed '/tmp/tmp.1xFM21aPnf'
++++ rm -rf '/distro/workspace/*.tar.gz'
++++ install_cleanup_trap
++++ set -e
++++ trap cleanup SIGINT SIGTERM
++++ install_fail_on_error_trap
++++ set -e
++++ trap 'echo_red "build failed, unmounting image..." && cd $DIST_PATH && ( unmount_image $BASE_MOUNT_PATH force || true ) && echo_red -e "\nBUILD FAILED!\n"' ERR
++++ unmount_image /distro/workspace/mount force
++++ mount_path=/distro/workspace/mount
++++ force=
++++ '[' 2 -gt 1 ']'
++++ force=force
++++ sync
++++ '[' -n force ']'
+++++ sudo lsof -t /distro/workspace/mount
+++++ sudo mount
+++++ grep /distro/workspace/mount
+++++ awk -F ' on ' '{print $2}'
+++++ awk '{print $1}'
+++++ sort -r
++++ pushd /distro/workspace
+/distro/workspace /distro
++++ '[' -e '*.img' ']'
++++ '[' '!' -f /distro/image/2025-12-04-raspios-trixie-armhf-lite.img.xz ']'
++++ '[' /distro/image/2025-12-04-raspios-trixie-armhf-lite.img.xz == '' ']'
++++ [[ /distro/image/2025-12-04-raspios-trixie-armhf-lite.img.xz =~ \.img$ ]]
++++ 7za x -aoa /distro/image/2025-12-04-raspios-trixie-armhf-lite.img.xz
+
+7-Zip (a) [64] 16.02 : Copyright (c) 1999-2016 Igor Pavlov : 2016-05-21
+p7zip Version 16.02 (locale=C,Utf16=off,HugeFiles=on,64 bits,12 CPUs 12th Gen Intel(R) Core(TM) i5-12450HX (90672),ASM,AES-NI)
+
+Scanning the drive for archives:
+1 file, 521156000 bytes (498 MiB)
+
+Extracting archive: /distro/image/2025-12-04-raspios-trixie-armhf-lite.img.xz
+--
+Path = /distro/image/2025-12-04-raspios-trixie-armhf-lite.img.xz
+Type = xz
+Physical Size = 521156000
+Method = LZMA2:26 CRC64
+Streams = 1
+Blocks = 14
+
+Everything is Ok
+
+Size:       2692743168
+Compressed: 521156000
+++++ ls
+++++ grep '.img$\|.raw$'
+++++ head -n 1
++++ BASE_IMG_PATH=2025-12-04-raspios-trixie-armhf-lite.img
++++ '[' '!' -f 2025-12-04-raspios-trixie-armhf-lite.img ']'
+++++ basename 2025-12-04-raspios-trixie-armhf-lite.img
++++ export CUSTOM_PI_OS_BUILDBASE=2025-12-04-raspios-trixie-armhf-lite.img
++++ CUSTOM_PI_OS_BUILDBASE=2025-12-04-raspios-trixie-armhf-lite.img
++++ '[' -n 200 ']'
++++ enlarge_ext 2025-12-04-raspios-trixie-armhf-lite.img 2 200
++++ image=2025-12-04-raspios-trixie-armhf-lite.img
++++ partition=2
++++ size=200
++++ echo_green 'Adding 200 MB to partition 2 of 2025-12-04-raspios-trixie-armhf-lite.img'
++++ echo -e -n '\e[92m'
+[92m+++ echo Adding 200 MB to partition 2 of 2025-12-04-raspios-trixie-armhf-lite.img
+Adding 200 MB to partition 2 of 2025-12-04-raspios-trixie-armhf-lite.img
++++ echo -e -n '\e[0m'
+[0m++++ sfdisk --json 2025-12-04-raspios-trixie-armhf-lite.img
+++++ jq '.partitiontable.partitions[] | select(.node ==  "2025-12-04-raspios-trixie-armhf-lite.img2").start'
++++ start=1064960
++++ offset=545259520
++++ dd if=/dev/zero bs=1M count=200
+200+0 records in
+200+0 records out
+209715200 bytes (210 MB, 200 MiB) copied, 0.799273 s, 262 MB/s
++++ fdisk 2025-12-04-raspios-trixie-armhf-lite.img
+
+Welcome to fdisk (util-linux 2.38.1).
+Changes will remain in memory only, until you decide to write them.
+Be careful before using the write command.
+
+
+Command (m for help): Disk 2025-12-04-raspios-trixie-armhf-lite.img: 2.7 GiB, 2902458368 bytes, 5668864 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disklabel type: dos
+Disk identifier: 0xf082de18
+
+Device                                    Boot   Start     End Sectors  Size Id Type
+2025-12-04-raspios-trixie-armhf-lite.img1        16384 1064959 1048576  512M  c W95 FAT32 (LBA)
+2025-12-04-raspios-trixie-armhf-lite.img2      1064960 5259263 4194304    2G 83 Linux
+
+Command (m for help): Partition number (1,2, default 2): 
+Partition 2 has been deleted.
+
+Command (m for help): Partition type
+   p   primary (1 primary, 0 extended, 3 free)
+   e   extended (container for logical partitions)
+Select (default p): Partition number (2-4, default 2): First sector (2048-5668863, default 2048): Last sector, +/-sectors or +/-size{K,M,G,T,P} (1064960-5668863, default 5668863): 
+Created a new partition 2 of type 'Linux' and of size 2.2 GiB.
+Partition #2 contains a ext4 signature.
+
+Command (m for help): 
+Disk 2025-12-04-raspios-trixie-armhf-lite.img: 2.7 GiB, 2902458368 bytes, 5668864 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disklabel type: dos
+Disk identifier: 0xf082de18
+
+Device                                    Boot   Start     End Sectors  Size Id Type
+2025-12-04-raspios-trixie-armhf-lite.img1        16384 1064959 1048576  512M  c W95 FAT32 (LBA)
+2025-12-04-raspios-trixie-armhf-lite.img2      1064960 5668863 4603904  2.2G 83 Linux
+
+Command (m for help): The partition table has been altered.
+Syncing disks.
+
++++ detach_all_loopback 2025-12-04-raspios-trixie-armhf-lite.img
++++ image_name=2025-12-04-raspios-trixie-armhf-lite.img
+++++ losetup
+++++ grep 2025-12-04-raspios-trixie-armhf-lite.img
+++++ awk '{ print $1 }'
++++ test_for_image 2025-12-04-raspios-trixie-armhf-lite.img
++++ '[' '!' -f 2025-12-04-raspios-trixie-armhf-lite.img ']'
+++++ losetup -f --show -o 545259520 2025-12-04-raspios-trixie-armhf-lite.img
+losetup: 2025-12-04-raspios-trixie-armhf-lite.img: failed to set up loop device: No such file or directory
++++ LODEV=
